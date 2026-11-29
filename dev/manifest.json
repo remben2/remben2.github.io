@@ -1,0 +1,29 @@
+{
+  "name": "Where? Béta",
+  "short_name": "Where? Béta",
+  "description": "Budapesti bulik, koncertek és kocsmák egy helyen.",
+  "lang": "hu",
+  "start_url": "/dev/",
+  "scope": "/dev/",
+  "display": "standalone",
+  "background_color": "#060806",
+  "theme_color": "#060806",
+  "icons": [
+    {
+      "src": "/dev/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/dev/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/dev/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

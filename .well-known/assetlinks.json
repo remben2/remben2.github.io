@@ -5,7 +5,10 @@
       "namespace": "android_app",
       "package_name": "hu.where.app",
       "sha256_cert_fingerprints": [
-        "1B:68:28:1E:8E:F3:7F:BE:46:EA:D2:56:15:F5:5D:1B:9B:0F:E5:C2:57:F7:18:86:C9:09:BF:AF:B7:1C:8C:9C"
+        "1B:68:28:1E:8E:F3:7F:BE:46:EA:D2:56:15:F5:5D:1B:9B:0F:E5:C2:57:F7:18:86:C9:09:BF:AF:B7:1C:8C:9C",
+        "62:C5:DD:2C:A4:64:E1:32:A1:D8:94:6A:F6:B9:1E:77:8D:06:41:25:42:57:33:CF:1C:BD:46:7E:05:99:00:3C",
+        "DB:19:DF:AF:9A:EE:C0:43:53:9B:C3:E7:28:E2:B4:9B:D3:53:32:F9:1E:9A:31:A6:85:01:DD:6C:0C:64:92:8F",
+        "C6:5E:90:A0:77:2A:E4:F2:AF:39:2C:6A:9A:52:36:44:1F:EE:5B:BF:6F:E2:C9:6E:7D:13:81:61:2B:41:5A:A1"
       ]
     }
   }

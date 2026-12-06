@@ -1,3 +1,0 @@
-var _sentryDebugIds,_sentryDebugIdIdentifier;void 0===_sentryDebugIds&&(_sentryDebugIds={});try{var stack=(new Error).stack;stack&&(_sentryDebugIds[stack]="d9d5934e-019b-4805-985b-eff8e1755a8c",_sentryDebugIdIdentifier="sentry-dbid-d9d5934e-019b-4805-985b-eff8e1755a8c")}catch(e){}
-var SENTRY_RELEASE;SENTRY_RELEASE={name: "Where?", version: "1.0.0"};
-__d(function(g,r,i,a,m,e,d){"use strict";Object.defineProperty(e,'__esModule',{value:!0}),Object.defineProperty(e,"default",{enumerable:!0,get:function(){return l}});var t=r(d[0]),n=r(d[1]),u=r(d[2]),c=r(d[3]);function l(){const l=(0,t.c)(2),{slug:o}=(0,u.useVenueAccount)();let s;return l[0]!==o?(s=o?(0,c.jsx)(n.VenueEventList,{slug:o,home:!0}):null,l[0]=o,l[1]=s):s=l[1],s}},2312,[1558,2337,2428,797]);

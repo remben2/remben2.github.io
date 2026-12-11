@@ -1,0 +1,3 @@
+var _sentryDebugIds,_sentryDebugIdIdentifier;void 0===_sentryDebugIds&&(_sentryDebugIds={});try{var stack=(new Error).stack;stack&&(_sentryDebugIds[stack]="49468cb1-82ef-4924-8d09-1283d47b6f4a",_sentryDebugIdIdentifier="sentry-dbid-49468cb1-82ef-4924-8d09-1283d47b6f4a")}catch(e){}
+var SENTRY_RELEASE;SENTRY_RELEASE={name: "Where?", version: "1.0.0"};
+__d(function(g,r,i,a,m,e,d){"use strict";Object.defineProperty(e,'__esModule',{value:!0}),Object.defineProperty(e,"default",{enumerable:!0,get:function(){return o}});var t=r(d[0]),n=r(d[1]),c=r(d[2]);function o(){const o=(0,t.c)(1);let u;return o[0]===Symbol.for("react.memo_cache_sentinel")?(u=(0,c.jsx)(n.Redirect,{href:{pathname:"/post/new",params:{source:"camera"}}}),o[0]=u):u=o[0],u}},2321,[1564,793,797]);

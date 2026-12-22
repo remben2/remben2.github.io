@@ -7,7 +7,6 @@
 <meta name="description" content="A Where? fiók és a hozzá tartozó adatok törlése.">
 <title>Adatok törlése · Where?</title>
 <link rel="icon" href="/favicon.ico">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap">
 <style>
 :root{--bg:#060806;--surface:#191F1A;--fg:#EFF3F0;--muted:#A0A7A1;--accent:#39FF88;color-scheme:dark}
 *,*::before,*::after{box-sizing:border-box}
@@ -24,10 +23,12 @@ strong{color:var(--fg)}
 .btn{display:block;text-align:center;padding:16px;border-radius:999px;font:600 1rem/1 inherit;text-decoration:none;background:var(--accent);color:#060806}
 .btn:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 a{color:var(--fg)}
+.mark{width:48px;height:48px;display:block}
 </style>
 </head>
 <body>
 <main>
+  <svg class="mark" viewBox="0 0 320 320" aria-hidden="true"><path d="M88 0 L232 0 C293.6 0 320 26.4 320 88 L320 232 C320 293.6 293.6 320 232 320 L88 320 C26.4 320 0 293.6 0 232 L0 88 C0 26.4 26.4 0 88 0 Z" fill="#39FF88"/><path d="M124.28 147.42 A41.25 41.25 0 1 1 196.42 146.16 L149.47 234.46" fill="none" stroke="#060806" stroke-width="31.25" stroke-linecap="round" stroke-linejoin="round"/><path d="M172.5 126.79 A12.5 12.5 0 1 0 147.5 126.79 A12.5 12.5 0 1 0 172.5 126.79 Z" fill="#060806"/></svg>
   <h1>Where? fiók törlése</h1>
   <p>A fiókodat bármikor törölheted. A törlés azonnali és végleges, utána nem tudjuk visszaállítani.</p>
 
@@ -52,32 +53,27 @@ a{color:var(--fg)}
   </section>
 
   <section class="card">
-    <h2>Csak a Facebook-kapcsolat megszüntetése</h2>
-    <p>A Facebookon a Beállítások és adatvédelem → Beállítások → Alkalmazások és webhelyek menüben eltávolíthatod a Where?-t. Ezután a Facebookról nem kapunk új adatot. A már elmentett ismerős-kapcsolatokat a fiók törlésével vagy kérésre töröljük.</p>
-  </section>
-
-  <section class="card">
     <h2>Mi törlődik</h2>
     <ul>
       <li>a fiókod: e-mail cím, jelszó, név, @felhasználónév, profilkép, bemutatkozás</li>
       <li>a posztjaid, hozzászólásaid, kedveléseid és a feltöltött képeid, videóid</li>
-      <li>az üzeneteid és hangüzeneteid, a közös terveid</li>
-      <li>az értékeléseid és fotóik, a mentett helyek és programok, a követéseid</li>
-      <li>az ízlésed, a „Hol jártam” napló és minden helyadat</li>
-      <li>a jegyeid és a visszajelzéseid képernyőképei</li>
+      <li>az üzeneteid és hangüzeneteid (a beszélgetőtársaidnál is eltűnnek), a közös terveid</li>
+      <li>az értékeléseid és fotóik, a mentett helyek, a követéseid, a „Megyek” jelöléseid</li>
+      <li>az ízlésed és a kérdőív válaszai</li>
+      <li>a visszajelzéseid és a hozzájuk csatolt képernyőképek</li>
     </ul>
-    <p style="margin-top:10px">A képek a tárhelyről legkésőbb egy napon belül törlődnek. A heti biztonsági mentésekből a régi adat legkésőbb 30 nap alatt kikerül.</p>
+    <p style="margin-top:10px">Az adatbázisból a törlés azonnali. A képek és videók fájljai a tárhelyről, az adatok pedig a heti, titkosított biztonsági mentésekből legkésőbb 30 napon belül kerülnek ki.</p>
   </section>
 
   <section class="card">
     <h2>Mi marad meg</h2>
     <ul>
-      <li>Online fizetett jegynél a fizetés adatait a Stripe (a fizetési szolgáltató) a saját szabályai szerint őrzi meg, ezt mi nem tudjuk törölni.</li>
-      <li>A névtelen, összesített statisztika (pl. hányan nézték meg egy hely oldalát) nem köthető hozzád, ez megmarad.</li>
+      <li>Név és fiók nélkül megmaradnak az általad tett bejelentések (a lezárásuk után 1 évig) és a helyek adataihoz küldött javításaid (például nyitvatartás).</li>
+      <li>A névtelen, összesített statisztika (például hányan nézték meg egy hely oldalát) nem köthető hozzád, ez megmarad.</li>
     </ul>
   </section>
 
-  <p><a href="/">Vissza a Where?-re</a> · <a href="/adatvedelem/">Adatvédelmi tájékoztató</a></p>
+  <p><a href="/">Vissza a Where?-re</a> · <a href="/adatvedelem/">Adatvédelmi tájékoztató</a> · <a href="/aszf/">Felhasználási feltételek</a></p>
 </main>
 </body>
 </html>

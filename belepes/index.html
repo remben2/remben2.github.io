@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Where? – belépés</title>
+<style>
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;background:#060806;color:#EFF3F0;font:17px/1.5 system-ui,sans-serif;text-align:center;padding:24px;box-sizing:border-box}
+p{margin:0;max-width:320px}
+a{background:#39FF88;color:#060806;text-decoration:none;font-weight:700;padding:14px 28px;border-radius:26px}
+[hidden]{display:none}
+</style>
+</head>
+<body>
+<p id="msg">Visszaviszünk az appba.</p>
+<a id="back" hidden>Vissza az appba</a>
+<script>
+// A Google ide tér vissza a belépés után (src/features/social-login.ts, GOOGLE_REDIRECT). Az oldal semmit nem tárol és
+// sehova nem küld: a címsor # utáni részét (amit a böngésző a szervernek sem ad át) adja tovább az appnak. A cél rögzített.
+(function () {
+  var hash = location.hash.slice(1);
+  var p = new URLSearchParams(hash);
+  var msg = document.getElementById('msg');
+  var back = document.getElementById('back');
+  try { history.replaceState(null, '', location.pathname); } catch (e) {}
+  if (!p.get('id_token') && !p.get('error')) {
+    msg.textContent = 'Ez az oldal a Where? app belépéséhez kell. Nyisd meg az appot, és ott lépj be.';
+    return;
+  }
+  var out = new URLSearchParams();
+  ['id_token', 'state', 'error'].forEach(function (k) { if (p.get(k)) out.set(k, p.get(k)); });
+  var url = 'where://auth-callback#' + out.toString();
+  back.href = url;
+  // Androidon a böngésző koppintás nélkül letilthatja az app megnyitását: ezért gomb is van
+  back.hidden = false;
+  location.replace(url);
+})();
+</script>
+</body>
+</html>
